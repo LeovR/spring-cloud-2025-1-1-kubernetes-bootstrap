@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: config-k8s-demo
+  cloud:
+    config:
+      discovery:
+        enabled: true
+    kubernetes:
+      config:
+        enabled: false
